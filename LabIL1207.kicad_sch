@@ -3206,28 +3206,6 @@
 		)
 		(uuid "82a3f36d-eb9c-45dc-826b-2de634f1af1b")
 	)
-	(rectangle
-		(start 138.43 69.85)
-		(end 175.26 96.52)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dac19509-d52b-4963-be85-35f5a0b0b308")
-	)
-	(text "Pins for switch"
-		(exclude_from_sim no)
-		(at 167.132 83.312 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "1d72fdb4-411e-4303-a921-8c617d79a9db")
-	)
 	(text "Batteri pins\n"
 		(exclude_from_sim no)
 		(at 157.988 112.014 0)
@@ -3258,16 +3236,6 @@
 		)
 		(uuid "8e7192e3-5230-4a36-974c-7235d549de10")
 	)
-	(text "UT\n"
-		(exclude_from_sim no)
-		(at 140.716 88.392 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a704e153-4105-4581-9bdb-bb99d030434e")
-	)
 	(text "Resistor som får spänningsfall till 3.3V från 5V \n"
 		(exclude_from_sim no)
 		(at 56.388 22.352 0)
@@ -3287,16 +3255,6 @@
 			)
 		)
 		(uuid "d7caf223-4d2f-46fd-ba45-e068ebb7b225")
-	)
-	(text "IN"
-		(exclude_from_sim no)
-		(at 141.224 72.898 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "fc3a2377-a2ab-4e8f-8800-784d97819574")
 	)
 	(text_box "GPS PINS\n"
 		(exclude_from_sim no)
@@ -4030,6 +3988,16 @@
 		)
 		(uuid "f8f7ced8-015b-435e-817a-2aee79cd786e")
 	)
+	(label "BOUT"
+		(at 156.21 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00d683a4-f9ab-4fbd-980e-d2c817043748")
+	)
 	(label "SDA"
 		(at 207.01 43.18 180)
 		(effects
@@ -4039,16 +4007,6 @@
 			(justify right bottom)
 		)
 		(uuid "07c9e76a-76ab-476e-a12d-4eb162b14715")
-	)
-	(label "BIN"
-		(at 143.51 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0b57e498-cea7-4635-9857-852f27da72a2")
 	)
 	(label "RX"
 		(at 93.98 99.06 0)
@@ -4121,24 +4079,14 @@
 		(uuid "44ffd0c1-ac24-46a2-a431-791f103f1180")
 	)
 	(label "BIN"
-		(at 148.59 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "48c60eec-ee48-4153-ad21-88099d3c66e9")
-	)
-	(label "GND"
-		(at 146.05 86.36 180)
+		(at 146.05 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "5302085b-8c93-4d5d-8574-420517dffdbb")
+		(uuid "52e3f4f4-3e04-40e4-9527-3b514e39735b")
 	)
 	(label "3V3"
 		(at 34.29 26.67 180)
@@ -4171,14 +4119,14 @@
 		(uuid "64cb90c9-7511-4d4b-91a8-ce09f5ddc120")
 	)
 	(label "BOUT"
-		(at 148.59 86.36 0)
+		(at 142.24 27.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "87717a43-31ec-4e42-8d47-960649c8a6c9")
+		(uuid "7437d971-0cb2-477b-b721-f9bd682ab42b")
 	)
 	(label "TX"
 		(at 76.2 72.39 0)
@@ -4199,16 +4147,6 @@
 			(justify right bottom)
 		)
 		(uuid "9ba79d77-0dd7-4082-ad42-bbc5491701ca")
-	)
-	(label "BIN"
-		(at 138.43 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9de19b9f-bd87-476c-a3f2-c40734ba8137")
 	)
 	(label "3V3"
 		(at 54.61 36.83 0)
@@ -4299,16 +4237,6 @@
 			(justify right bottom)
 		)
 		(uuid "dc555539-e0fa-4fe3-9307-1e4be111181c")
-	)
-	(label "GND"
-		(at 146.05 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e26af9f3-4f30-4bcf-b328-2feaa2bcaba3")
 	)
 	(label "VOUT"
 		(at 142.24 132.08 0)
@@ -5279,6 +5207,86 @@
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 151.13 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b17d72b-a51c-4a51-9120-b829741bf860")
+		(property "Reference" "SW3"
+			(at 151.13 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 151.13 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 151.13 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c8cb49a4-76eb-4cbc-85e9-1650cc548741")
+		)
+		(pin "1"
+			(uuid "62042c6d-be43-428d-ae9b-08b11f9fa50a")
+		)
+		(instances
+			(project "LabIL1207"
+				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -6683,88 +6691,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 148.59 77.47 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d130dffd-7e63-43c6-9dd3-9e23ef76129f")
-		(property "Reference" "J1"
-			(at 151.13 76.1999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 151.13 78.7399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 148.59 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "30963a09-952e-4db7-8cda-41915a91b174")
-		)
-		(pin "1"
-			(uuid "6cdde727-8f5d-4df8-889a-2de9ab89bec5")
-		)
-		(instances
-			(project "LabIL1207"
-				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 34.29 34.29 0)
 		(unit 1)
@@ -7321,88 +7247,6 @@
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 148.59 91.44 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff42eac8-7c55-456a-9dcc-3d74f0dba263")
-		(property "Reference" "J2"
-			(at 151.13 90.1699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 151.13 92.7099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 148.59 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5af03991-15e3-4a07-8fd3-fefe9afd091a")
-		)
-		(pin "1"
-			(uuid "88de3954-51f7-4ee0-8e4b-8cfe111af8f0")
-		)
-		(instances
-			(project "LabIL1207"
-				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "J2")
 					(unit 1)
 				)
 			)
