@@ -4038,6 +4038,16 @@
 		)
 		(uuid "24e5e915-75c4-44a7-b32e-84ed2d9504b4")
 	)
+	(label "BOUT"
+		(at 143.51 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "335e501e-f92a-4089-b959-3e02e6cad96c")
+	)
 	(label "3V3"
 		(at 157.48 147.32 0)
 		(effects
