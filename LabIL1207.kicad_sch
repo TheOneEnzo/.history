@@ -4453,7 +4453,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0755a51d-4049-48aa-b2f3-1acd13a32cbc")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 179.07 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,7 +4475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 176.2252 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4517,7 +4517,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -4535,7 +4535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ddbf1bf-0a9c-4e44-8e9f-5f02bd4faf15")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09"
 			(at 224.79 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4595,7 +4595,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -4613,7 +4613,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1714c164-47cc-47fe-9806-e1ac3f010664")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 210.82 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4635,7 +4635,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 207.9752 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4677,7 +4677,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -4695,7 +4695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d8c922f-445e-43f6-8786-909d3dcefc3d")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 165.1 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4717,7 +4717,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.782 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -4759,7 +4759,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "R7")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4797,7 +4797,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322510S"
 			(at 151.13 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4857,7 +4857,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22806a5d-897b-4a6b-ba84-4f5348f3db2e")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR07"
 			(at 199.39 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4917,7 +4917,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR010")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -4935,7 +4935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a2d7e8a-ff49-4ddf-a596-5fea702ee7ec")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR01"
 			(at 20.32 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4995,7 +4995,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR03")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -5033,7 +5033,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
 			(at 168.91 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5093,7 +5093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "466a35fb-f11e-431a-96c1-34400eba79b5")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 209.55 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5113,7 +5113,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_1.00mm:PinSocket_1x04_P1.00mm_Vertical"
 			(at 208.28 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5161,7 +5161,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -5179,7 +5179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a265aad-daca-4233-b2fd-395bebe3a343")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 165.1 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5201,7 +5201,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.782 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -5243,7 +5243,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -5261,7 +5261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5add8406-ab17-4a86-acfb-84b52b3f02cc")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR04"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5321,7 +5321,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR02")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -5513,7 +5513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a1bb796-674d-4a57-94d8-f5f8a4601b0e")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 226.9333 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +5643,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -5661,7 +5661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "829e68e5-b271-4699-a4d5-cff02ca838a1")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR011"
 			(at 254 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5721,7 +5721,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR07")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -5739,7 +5739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8932ddae-c802-47f8-9d5c-9dd44c78e986")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 270.51 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +5800,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -5817,7 +5817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c972019-5302-40fa-b68b-69b3f49a2218")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 130.302 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5839,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5881,7 +5881,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -5921,7 +5921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 240.9952 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6001,7 +6001,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 256.54 54.9148 0)
 			(hide yes)
 			(show_name no)
@@ -6061,7 +6061,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f765dff-19ac-47aa-9bdc-f5b239a81ebf")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR05"
 			(at 151.13 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6121,7 +6121,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR01")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -6139,7 +6139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fc8fc55-446b-4b27-83a5-e956d042a697")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 56.7533 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6314,7 +6314,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -6332,7 +6332,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0764729-64c5-4161-bdb8-5dfbee0b0a3c")
-		(property "Reference" "J5"
+		(property "Reference" "J1"
 			(at 90.17 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6352,7 +6352,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 91.44 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6400,7 +6400,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "J5")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -6495,7 +6495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bedccb4f-813b-4f61-a02d-c3d5b9185b68")
-		(property "Reference" "R5"
+		(property "Reference" "R2"
 			(at 72.136 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6517,7 +6517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 75.692 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -6559,7 +6559,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "R5")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6577,7 +6577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5ac1d34-d570-4892-8c46-4ca40376ea15")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR08"
 			(at 207.01 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6637,7 +6637,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR012")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6655,7 +6655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5c9744e-804b-489f-b653-ac08c59581a4")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR02"
 			(at 54.61 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6715,7 +6715,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR05")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -6812,7 +6812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1f4a3ae-2ca7-46d3-9b96-f7bad15c8daf")
-		(property "Reference" "R4"
+		(property "Reference" "R1"
 			(at 28.956 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6834,7 +6834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 32.512 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -6876,7 +6876,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "R4")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6894,7 +6894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db6c48c1-65c8-47fb-8b81-04023df536ca")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 257.81 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6916,7 +6916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 254.9652 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6958,7 +6958,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6976,7 +6976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e113c863-d23f-49e4-8240-9dbecc40b3e4")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR06"
 			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7036,7 +7036,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR013")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7053,7 +7053,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4ad7828-6884-4d03-ae58-1aa846ce93d7")
-		(property "Reference" "C2"
+		(property "Reference" "C1"
 			(at 130.81 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7075,7 +7075,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 138.1252 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7117,7 +7117,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "C2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -7215,7 +7215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec55add1-bb8c-4bab-b815-2c545dcf707e")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 205.74 60.325 0)
 			(hide yes)
 			(show_name no)
@@ -7275,7 +7275,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7293,7 +7293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee1f7d85-4ff8-4376-a641-b98f809d3036")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR03"
 			(at 92.71 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7353,7 +7353,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR04")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7371,7 +7371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1bac239-2a23-45ca-a7b6-f1d3228ae81c")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 139.7 48.895 0)
 			(hide yes)
 			(show_name no)
@@ -7431,7 +7431,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7449,7 +7449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4a45b11-181e-4080-8203-4e28fa0b8982")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR010"
 			(at 240.03 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7509,7 +7509,7 @@
 		(instances
 			(project "LabIL1207"
 				(path "/1799a169-cd5c-4bb1-93bd-dc48baa183c1"
-					(reference "#PWR08")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
