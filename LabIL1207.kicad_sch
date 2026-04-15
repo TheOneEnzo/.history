@@ -4140,16 +4140,6 @@
 		)
 		(uuid "5302085b-8c93-4d5d-8574-420517dffdbb")
 	)
-	(label "VCC"
-		(at 147.32 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a6f1cb7-5cdc-4540-ac86-0b637734a934")
-	)
 	(label "3V3"
 		(at 34.29 26.67 180)
 		(effects
@@ -4159,6 +4149,16 @@
 			(justify right bottom)
 		)
 		(uuid "5d9c239e-c239-46a2-90c9-e03f748b88ad")
+	)
+	(label "BIN"
+		(at 147.32 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6468e6ee-b9c4-48fd-9968-c738fd43751e")
 	)
 	(label "SDA"
 		(at 76.2 80.01 0)
