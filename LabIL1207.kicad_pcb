@@ -2930,7 +2930,7 @@
 		(property "Reference" "J3"
 			(at -0.29 -2.25 90)
 			(layer "F.SilkS")
-			(uuid "74120ffa-c79d-406e-8b1a-5972e6e26400")
+			(uuid "1d0cc534-4fe4-4e9c-b30d-7e46deaa1de7")
 			(effects
 				(font
 					(size 1 1)
@@ -2941,7 +2941,7 @@
 		(property "Value" "Conn_01x04_Socket"
 			(at -0.29 5.25 90)
 			(layer "F.Fab")
-			(uuid "64be34ef-b85e-45c1-83b5-1a44bf7a642c")
+			(uuid "d7d70528-9412-410a-934a-0de8273faca4")
 			(effects
 				(font
 					(size 1 1)
@@ -2953,7 +2953,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a2ac3c7-1d2b-4d65-a5fa-bfccc11edd4d")
+			(uuid "daaf462f-1b86-42d1-9fbc-ded230c73e02")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2964,7 +2964,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f073f412-1e1a-4911-96f5-816cecf9b3b4")
+			(uuid "918753d9-1756-439e-ad71-d6f396cf2207")
 			(effects
 				(font
 					(size 1.27 1.27)
