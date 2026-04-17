@@ -583,7 +583,7 @@
 			)
 		)
 		(property "Value" "MPU-6050"
-			(at -1.5 26 0)
+			(at -3.5 0 0)
 			(layer "F.Fab")
 			(uuid "4e79ff5c-feab-4f44-97ae-9eddd19cef00")
 			(effects
@@ -2140,7 +2140,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 -2 90)
+			(at 0 1.5 90)
 			(layer "F.SilkS")
 			(uuid "9df156e9-25be-4c1f-8e13-8d8a09159f75")
 			(effects
@@ -2298,7 +2298,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
-			(at 0 -1.68 90)
+			(at 0 2.5 90)
 			(layer "F.SilkS")
 			(uuid "c0a72133-e8e5-408e-b839-d69685fed28f")
 			(effects
@@ -2810,7 +2810,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 2.725 0 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "5820bc7f-adf6-4dd8-8545-3ecaa7fb8523")
 			(effects
@@ -3231,7 +3231,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at -3 0 90)
+			(at 0 -2.5 180)
 			(layer "F.SilkS")
 			(uuid "41cb1245-3680-4672-a1bd-51641f33588b")
 			(effects
@@ -3593,7 +3593,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at -0.5 1.5 90)
+			(at 0 1.5 90)
 			(layer "F.SilkS")
 			(uuid "26a319cc-af75-46d2-9486-66ab336b6c64")
 			(effects
@@ -4867,7 +4867,7 @@
 		(descr "Single 2.4 GHz Wi-Fi and Bluetooth combo chip https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf")
 		(tags "Single 2.4 GHz Wi-Fi and Bluetooth combo  chip")
 		(property "Reference" "U1"
-			(at -10.61 8.43 90)
+			(at -0.25 11.565 180)
 			(layer "F.SilkS")
 			(uuid "92f82319-bb56-4534-a861-1b369519fe52")
 			(effects
