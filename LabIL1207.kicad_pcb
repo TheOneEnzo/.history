@@ -5996,6 +5996,18 @@
 		(layer "Edge.Cuts")
 		(uuid "30cc6f7c-6ebf-4d3e-8b7e-bc009e6a67dc")
 	)
+	(gr_text "Tomas Matty Lab IL1207\n"
+		(at 164 80.5 90)
+		(layer "F.SilkS")
+		(uuid "85eb4fa9-431e-4e98-9f59-32472a900a6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 117 75.08)
 		(end 125.46 75.08)
