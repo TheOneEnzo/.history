@@ -3551,7 +3551,7 @@
 	)
 	(text_box "GPS PINS\n"
 		(exclude_from_sim no)
-		(at 198.12 91.44 0)
+		(at 129.54 88.9 0)
 		(size 34.29 27.94)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3571,7 +3571,7 @@
 	)
 	(text_box "Voltage regulator unit\n"
 		(exclude_from_sim no)
-		(at 125.73 95.25 0)
+		(at 123.19 13.97 0)
 		(size 66.04 71.12)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3937,7 +3937,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 109.22) (xy 210.82 106.68)
+			(xy 142.24 106.68) (xy 142.24 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3957,7 +3957,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 110.49) (xy 208.28 106.68)
+			(xy 139.7 107.95) (xy 139.7 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4277,7 +4277,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 107.95) (xy 205.74 106.68)
+			(xy 137.16 105.41) (xy 137.16 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4446,7 +4446,7 @@
 		(uuid "335e501e-f92a-4089-b959-3e02e6cad96c")
 	)
 	(label "VOUT"
-		(at 213.36 106.68 0)
+		(at 144.78 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4466,7 +4466,7 @@
 		(uuid "4008cd23-eb5b-456f-ac4f-559c7ada5180")
 	)
 	(label "TX"
-		(at 208.28 110.49 180)
+		(at 139.7 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4536,7 +4536,7 @@
 		(uuid "96d1b31d-62dc-49a9-ada4-b6c9f833df0e")
 	)
 	(label "RX"
-		(at 205.74 107.95 180)
+		(at 137.16 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4596,7 +4596,7 @@
 		(uuid "cbde9538-a27e-4a31-b56b-c53a88ef18b3")
 	)
 	(label "GND"
-		(at 210.82 109.22 0)
+		(at 142.24 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5277,7 +5277,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Socket")
-		(at 208.28 101.6 90)
+		(at 139.7 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5288,7 +5288,7 @@
 		(fields_autoplaced yes)
 		(uuid "466a35fb-f11e-431a-96c1-34400eba79b5")
 		(property "Reference" "J3"
-			(at 209.55 96.52 90)
+			(at 140.97 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5298,7 +5298,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 209.55 99.06 90)
+			(at 140.97 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5308,7 +5308,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_1.00mm:PinSocket_1x04_P1.00mm_Vertical"
-			(at 208.28 101.6 0)
+			(at 139.7 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5319,7 +5319,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 101.6 0)
+			(at 139.7 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5330,7 +5330,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 208.28 101.6 0)
+			(at 139.7 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
